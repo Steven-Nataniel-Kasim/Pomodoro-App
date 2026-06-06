@@ -1,0 +1,10 @@
+{
+  "name": "Pomodoro Focus 50/10",
+  "description": "Desktop-optimized Pomodoro timer with 50-minute focus sessions, 10-minute breaks, and detailed weekly productivity tracking.",
+  "requestFramePermissions": [
+    "notifications"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
