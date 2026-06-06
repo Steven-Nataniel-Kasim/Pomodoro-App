@@ -1,65 +1,65 @@
 # Pomodoro Focus 50-10
 
-Pomodoro Focus 50-10 adalah aplikasi desktop timer produktivitas untuk sesi fokus 50 menit dan istirahat 10 menit. App ini dibuat dengan React, Vite, dan Tauri, sehingga bisa berjalan sebagai aplikasi desktop Windows.
+Pomodoro Focus 50-10 is a desktop productivity timer for 50-minute focus sessions and 10-minute breaks. The app is built with React, Vite, and Tauri, so it can run as a native desktop application on Windows.
 
-## Tujuan Repo
+## Repository Purpose
 
-Repo ini berisi source code aplikasi Pomodoro desktop:
+This repository contains the source code for the Pomodoro desktop app:
 
-- Timer fokus 50/10.
-- Notifikasi saat sesi selesai.
-- Penyimpanan progress secara lokal.
-- Statistik produktivitas mingguan.
-- Build desktop Windows menggunakan Tauri.
+- 50/10 focus timer.
+- Notifications when a session ends.
+- Local progress storage.
+- Weekly productivity statistics.
+- Windows desktop builds using Tauri.
 
-## Download dan Install
+## Download and Install
 
-### Cara paling mudah
+### Easiest Way
 
-1. Buka halaman **Releases** repo ini:
+1. Open the **Releases** page:
    [GitHub Releases](https://github.com/Steven-Nataniel-Kasim/Pomodoro-App/releases)
-2. Download file installer Windows:
+2. Download the Windows installer:
    `Pomodoro Focus 50-10_0.1.0_x64-setup.exe`
-3. Jalankan file installer tersebut.
-4. Setelah selesai, buka aplikasi **Pomodoro Focus 50-10** dari Start Menu atau shortcut aplikasi.
+3. Run the installer.
+4. After installation, open **Pomodoro Focus 50-10** from the Start Menu or app shortcut.
 
-### Kalau belum ada file di Releases
+### If There Is No Release Yet
 
-Build installer sendiri dari source code:
+You can build the installer from source:
 
 ```bash
 npm install
 npm run tauri:build
 ```
 
-Installer akan muncul di folder:
+The installer will be generated in:
 
 ```text
 src-tauri/target/release/bundle/nsis/
 ```
 
-File aplikasinya juga tersedia di:
+The standalone app executable is also available at:
 
 ```text
 src-tauri/target/release/pomodoro-focus-50-10.exe
 ```
 
-## Menjalankan untuk Development
+## Development
 
-Pastikan sudah install:
+Make sure you have installed:
 
 - Node.js
 - Rust
-- Tauri prerequisites untuk Windows
+- Tauri prerequisites for Windows
 
-Lalu jalankan:
+Then run:
 
 ```bash
 npm install
 npm run tauri:dev
 ```
 
-Untuk menjalankan versi web saja:
+To run only the web version:
 
 ```bash
 npm run dev
@@ -67,13 +67,13 @@ npm run dev
 
 ## Build
 
-Build frontend:
+Build the frontend:
 
 ```bash
 npm run build
 ```
 
-Build aplikasi desktop:
+Build the desktop app:
 
 ```bash
 npm run tauri:build
@@ -88,6 +88,6 @@ npm run tauri:build
 - Tailwind CSS
 - Recharts
 
-## Catatan
+## Notes
 
-Aplikasi ini menyimpan data secara lokal di perangkat pengguna. Tidak perlu login dan tidak membutuhkan koneksi internet untuk memakai timer setelah aplikasi terpasang.
+This app stores data locally on the user's device. No login is required, and the timer can be used without an internet connection after the app is installed.
